@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Last Lighthouse Keeper</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #1a1210; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; font-family: Georgia, 'Times New Roman', serif; }
+  #wrap { position: relative; width: 1280px; height: 720px; max-width: 100vw; max-height: 100vh; }
+  canvas { display: block; width: 100%; height: 100%; cursor: default; }
+  .hudbtn {
+    position: absolute; top: 10px; z-index: 5;
+    background: rgba(20, 12, 8, 0.75); color: #f5d98a;
+    border: 1px solid #b98a3e; border-radius: 6px;
+    font-family: Georgia, serif; font-size: 14px; padding: 6px 12px; cursor: pointer;
+  }
+  .hudbtn:hover { background: rgba(90, 60, 20, 0.9); }
+  #btnRestart { right: 118px; }
+  #btnSound { right: 10px; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <button class="hudbtn" id="btnRestart" type="button">↻ Restart</button>
+  <button class="hudbtn" id="btnSound" type="button">♪ Suara: On</button>
+</div>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
